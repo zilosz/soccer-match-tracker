@@ -1,6 +1,6 @@
 # Soccer Match Tracker
 
-A full-stack monorepo application for tracking soccer matches. A publically-accessible URL can be found [here](http://ec2-54-227-33-102.compute-1.amazonaws.com:5173/matches).
+A full-stack monorepo application for tracking soccer matches.
 
 ### Tech Stack
 - Frontend: *React.js*
